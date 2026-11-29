@@ -1,4 +1,4 @@
-# analysis/ -- follow-up analyses, rounds 28--61
+# analysis/ -- follow-up analyses, rounds 28--62
 
 Scripts, analysis plans, and result tables of the follow-up analyses on the TUEP v2.0.1 first-session cohort (200 patients, 50 canonical patient-level folds); rounds 50 and later also use the public Emotiv cohort (Zenodo 1252141, 299 subjects). The code of the earlier rounds (feature extraction, models, rounds 3--27) is in `../code/`. The manuscript (`../manuscript/`, Supplement S1--S3) describes each round and its status.
 
@@ -6,7 +6,7 @@ All analyses are **follow-up analyses**: every plan was written after the result
 
 ## Names that come from Indonesian
 
-File and folder names, CSV columns, and decision labels were kept as they were produced (the plans and scripts refer to them, and the stored results use them). Prose, comments, and messages are in English for rounds up to 50; the plans, hash notes, and script comments of rounds 51--61 are the original Indonesian files (so their SHA-256 values can be checked). Glossary:
+File and folder names, CSV columns, and decision labels were kept as they were produced (the plans and scripts refer to them, and the stored results use them). Prose, comments, and messages are in English for rounds up to 50; the plans, hash notes, and script comments of rounds 51--62 are the original Indonesian files (so their SHA-256 values can be checked). Glossary:
 
 | Name | Meaning |
 |---|---|
@@ -68,8 +68,13 @@ File and folder names, CSV columns, and decision labels were kept as they were p
 | 59 | Decision frequencies of the combined rule | `round59_*.py` |
 | 60 | Validation of the frozen rules on new simulation runs with unused seeds (independent audits) | `round60_*.py` |
 | 61 | Strictly nested inner selection for the control, random, and all-patient references (editorial review); descriptive re-summaries of stored results (decisions by rule and audit size, planning example, within-era differences, Emotiv subject flow) | `round61_*.py` |
+| 62 | Strictly nested null test with a random reference matched on the era composition of the training controls (era-matched reference VE; review of the Neuroscience Informatics version) | `round62_*.py` |
 
-Each plan lists its hypotheses, decision rules, predictions (written before the results), and the checks that were promised. Rounds 28--50 and 53 have an independent check (`*_cek_independen.py`) that recomputes the main numbers with a second implementation. For rounds 51--61, the hash files also record the `--check` reproductions of earlier outputs that were run before each round.
+Each plan lists its hypotheses, decision rules, predictions (written before the results), and the checks that were promised. Rounds 28--50 and 53 have an independent check (`*_cek_independen.py`) that recomputes the main numbers with a second implementation. For rounds 51--62, the hash files also record the `--check` reproductions of earlier outputs that were run before each round.
+
+`distribusi_fitur.py` and `distribusi_fitur.json` give the descriptive skewness and kurtosis of the raw and transformed band-power features of TUEP
+and Emotiv (the Emotiv rows and the transformed rows of Table S3.4; the TUEP raw and log rows come from `round49_strata_kurtosis.py`,
+`hasil49/F_kurtosis.csv`). The script writes its output to the original workstation folder `revisi_pakdwi/reviewer_20261106/`; change that path before re-running it.
 
 ## What is not included
 

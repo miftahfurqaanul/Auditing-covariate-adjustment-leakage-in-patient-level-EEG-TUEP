@@ -1,0 +1,31 @@
+Reproduksi putaran 61 (mode ketat), selisih AUC gabungan maksimum atas 100 replikasi:
+  C1: 0.00e+00
+  V0: 0.00e+00
+  VR: 0.00e+00
+
+AUC (persen), gabungan dan per lipatan; keputusan R1
+  C1: gabungan 50.65; per lipatan 50.43; R1 no evidence
+  V0: gabungan 54.98; per lipatan 55.96; R1 uncertain
+  VR: gabungan 52.33; per lipatan 52.99; R1 uncertain
+  VE: gabungan 53.15; per lipatan 53.75; R1 uncertain
+
+KONTRAS UTAMA (dibekukan): V0 - VE
+  V0 - VE: +1.83 pp (SD 1.14; 95% CI +1.61 to +2.06); t = 16.04, p = 2.76e-29
+
+Deskriptif (95% CI berpasangan atas replikasi; R2 bila terhadap C1)
+  VE - C1: +2.50 pp (SD 2.47; +2.01 to +2.99); p = 6.4e-17; R2 uncertain
+  VE - VR: +0.82 pp (SD 1.25; +0.57 to +1.07); p = 2.94e-09; R2 -
+  V0 - C1: +4.33 pp (SD 2.48; +3.84 to +4.82); p = 4.81e-32; R2 leakage
+  V0 - VR: +2.65 pp (SD 1.45; +2.36 to +2.94); p = 2.15e-33; R2 -
+  VR - C1: +1.68 pp (SD 2.29; +1.23 to +2.14); p = 6.31e-11; R2 uncertain
+
+Diagnostik desain (rerata [min, maks] atas 50 lipatan luar):
+  V0: n 80; era terkecil 4.8 [3, 6]; leverage maks 0.248 [0.205, 0.361]; fraksi epilepsi 0.000; usia 59.3; laki-laki 0.500
+  VR: n 80; era terkecil 10.9 [7, 15]; leverage maks 0.165 [0.129, 0.232]; fraksi epilepsi 0.498; usia 55.8; laki-laki 0.464
+  VE: n 80; era terkecil 4.8 [3, 6]; leverage maks 0.252 [0.183, 0.370]; fraksi epilepsi 0.458; usia 55.4; laki-laki 0.472
+
+C terpilih, median [min, maks] atas replikasi x lipatan:
+  C1: 0.0316 [0.001, 10]
+  V0: 3.16 [0.001, 10]
+  VR: 0.316 [0.001, 10]
+  VE: 10 [0.001, 10]

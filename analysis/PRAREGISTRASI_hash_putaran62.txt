@@ -1,0 +1,5 @@
+# Putaran 62: dokumen, kode, dan skrip ringkasan dicatat SEBELUM run (hanya --check: mode ketat replikasi 0 mereproduksi C1/V0/VR putaran 61 dengan selisih 0; 18 referensi VE bersih; AUC VE tidak dicetak)
+9468266c6f4f447c0f2f2a7ead50f0fa6bb233521a49b0f33606ebec4f0bd9a4  PRAREGISTRASI_putaran62.md
+a3fad1cc51e8799c61558c08db0311b1fb39fba9833acf5c57007adffdb0dd77  round62_referensi_era.py
+6ae5a495ae73a66bd94c8cd8df631bfdd514546c513437393eed5e3621693cf1  round62_ringkas.py
+2026-11-29T14:04:42+07:00
